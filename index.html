@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>MB Multiprocesso — Caldeiraria, Montagem e Manutenção Industrial | Salvador, Camaçari e Simões Filho</title>
+<meta name="description" content="MB Multiprocesso: caldeiraria, solda, tubulação, estrutura metálica, montagem, inspeção e manutenção industrial para plantas químicas, petroquímicas e alimentícias em Salvador, Camaçari/Polo, Simões Filho e Aratu.">
+<style>
+:root{--azul:#062a6e;--azul2:#0a3f9e;--amarelo:#ffc400;--escuro:#0b1220;--cinza:#eef2f7;--texto:#16233a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--texto);background:#fff;line-height:1.55}
+img{max-width:100%;display:block}
+.banner{background:var(--amarelo);color:#111;text-align:center;font-weight:700;padding:.55rem 1rem;font-size:.92rem}
+header{position:sticky;top:0;z-index:20;background:rgba(6,42,110,.96);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:.8rem 1rem;gap:1rem}
+.logo{font-size:1.5rem;font-weight:900;font-style:italic;letter-spacing:-.5px}.logo span{color:var(--amarelo)}
+.logo small{display:block;font-size:.62rem;font-style:normal;letter-spacing:.22em;text-transform:uppercase}
+nav{display:none;gap:1.2rem}nav a{color:#fff;text-decoration:none;font-weight:700;font-size:.95rem}
+.cta{background:var(--amarelo);color:#111!important;padding:.65rem 1rem;border-radius:6px;font-weight:900;text-decoration:none;display:inline-block}
+.hero{min-height:92svh;display:flex;align-items:flex-end;color:#fff;position:relative;overflow:hidden;background:var(--escuro)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kenburns 18s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,42,110,.25),rgba(4,18,48,.88) 78%)}
+.hero .inner{position:relative;z-index:2;padding:2rem 1.1rem 3rem;max-width:1100px;margin:auto;width:100%}
+.selo{display:inline-block;background:var(--amarelo);color:#111;font-weight:900;padding:.35rem .7rem;border-radius:4px;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em}
+h1{font-size:clamp(2rem,7vw,4.2rem);line-height:1.05;margin:1rem 0;text-transform:uppercase}
+h1 em{color:var(--amarelo);font-style:normal}
+.hero p{font-size:1.12rem;max-width:680px;margin-bottom:1.4rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn-ghost{border:2px solid #fff;color:#fff;padding:.65rem 1rem;border-radius:6px;font-weight:800;text-decoration:none}
+.faixa{background:var(--azul);color:#fff;padding:1rem;overflow:hidden;white-space:nowrap;font-weight:900;text-transform:uppercase}
+.faixa div{display:inline-block;animation:marquee 26s linear infinite}
+section{padding:3.2rem 1.1rem}
+.wrap{max-width:1100px;margin:auto}
+h2{font-size:clamp(1.7rem,5vw,2.6rem);text-transform:uppercase;line-height:1.1;margin-bottom:.6rem}
+h2 em{color:var(--azul2);font-style:normal}
+.sub{max-width:760px;margin-bottom:1.8rem;font-size:1.05rem}
+.grid{display:grid;gap:1rem}
+.card{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 10px 28px rgba(6,42,110,.14);transition:transform .25s}
+.card:hover{transform:translateY(-5px)}
+.card img{height:180px;width:100%;object-fit:cover}
+.card .pad{padding:1.1rem}.card h3{text-transform:uppercase;color:var(--azul);margin-bottom:.4rem}
+.obras{background:var(--escuro);color:#fff}.obras h2 em{color:var(--amarelo)}
+.obra{background:#13223f;border-radius:12px;overflow:hidden}
+.obra img{height:220px;width:100%;object-fit:cover}
+.obra .pad{padding:1rem}.obra h3{color:var(--amarelo);text-transform:uppercase}
+.local{font-weight:700;opacity:.85}
+.nota{font-size:.85rem;opacity:.75;margin-top:1.2rem}
+.prova{display:grid;gap:1rem;align-items:center}
+.prova img{border-radius:12px;height:100%;min-height:280px;object-fit:cover;width:100%}
+.lista{list-style:none;display:grid;gap:.7rem;margin-top:1rem}
+.lista li{background:var(--cinza);border-left:6px solid var(--amarelo);padding:.8rem 1rem;border-radius:6px;font-weight:700}
+.area{background:linear-gradient(135deg,var(--azul),var(--azul2));color:#fff}
+.cidades{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.cidades span{background:#fff;color:var(--azul);font-weight:900;padding:.7rem 1rem;border-radius:999px}
+.passos{display:grid;gap:1rem}
+.passo{background:var(--cinza);border-radius:12px;padding:1.3rem}
+.passo b{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--azul);color:var(--amarelo);font-size:1.25rem;margin-bottom:.7rem}
+details{background:var(--cinza);border-radius:10px;padding:1rem 1.2rem;margin-bottom:.7rem}
+summary{font-weight:900;cursor:pointer;color:var(--azul)}
+.final{background:var(--amarelo);text-align:center}
+.final .cta{background:var(--azul);color:#fff!important;font-size:1.1rem;padding:1rem 1.6rem}
+footer{background:var(--escuro);color:#cbd6ea;padding:2rem 1.1rem;text-align:center}
+.wa{position:fixed;right:1rem;bottom:1rem;z-index:30;background:#25d366;color:#fff;font-weight:900;padding:.9rem 1.1rem;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.3);text-decoration:none;animation:pulso 2s infinite}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.reveal.on{opacity:1;transform:none}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.1)}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@media(min-width:760px){nav{display:flex}.grid{grid-template-columns:repeat(2,1fr)}.passos{grid-template-columns:repeat(4,1fr)}.prova{grid-template-columns:1.1fr 1fr}}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(4,1fr)}.obras .grid{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="banner">Demonstração — aguardando aprovação · WhatsApp e dados de contato a confirmar</div>
+<header>
+  <div class="logo">MB <span>Multiprocesso</span><small>Montagens · Inspeções · Manutenção Industrial</small></div>
+  <nav><a href="#servicos">Serviços</a><a href="#obras">Obras</a><a href="#area">Área atendida</a><a href="#orcamento">Orçamento</a></nav>
+  <a class="cta" href="#orcamento">Pedir orçamento</a>
+</header>
+
+<div class="hero">
+  <img class="bg" src="assets/hero-galpao.webp" alt="Galpão industrial com estrutura metálica e plataforma elevatória em obra da MB Multiprocesso">
+  <div class="inner">
+    <span class="selo">Salvador · Camaçari/Polo · Simões Filho · Aratu</span>
+    <h1>Caldeiraria, montagem e <em>manutenção industrial</em> sem enrolação</h1>
+    <p>Pré-fabricação e montagem de tubulação, estrutura metálica e manutenção industrial para plantas químicas, petroquímicas e alimentícias.</p>
+    <div class="btns"><a class="cta" href="#orcamento">Solicitar orçamento</a><a class="btn-ghost" href="#obras">Ver obras realizadas</a></div>
+  </div>
+</div>
+
+<div class="faixa" aria-hidden="true"><div>Caldeiraria ✦ Solda ✦ Tubulação ✦ Estrutura metálica ✦ Montagem ✦ Inspeção ✦ Usinagem ✦ Instrumentação ✦ Elétrica ✦ Civil ✦ Caldeiraria ✦ Solda ✦ Tubulação ✦ Estrutura metálica ✦ Montagem ✦ Inspeção ✦ Usinagem ✦ Instrumentação ✦ Elétrica ✦ Civil ✦&nbsp;</div></div>
+
+<section id="servicos"><div class="wrap reveal">
+  <h2>Um fornecedor, <em>todas as frentes</em> da obra</h2>
+  <p class="sub">Do corte e da solda à montagem final: a MB reúne as especialidades que a sua planta precisa num contrato só.</p>
+  <div class="grid">
+    <article class="card"><img src="assets/obra-dipawa.webp" alt="Tanque industrial em fabricação e montagem"><div class="pad"><h3>Caldeiraria</h3><p>Fabricação, recuperação e montagem de tanques, vasos de pressão, silos, trocadores de calor e equipamentos.</p></div></article>
+    <article class="card"><img src="assets/obra-fortlev.webp" alt="Soldagem em equipamento industrial"><div class="pad"><h3>Solda</h3><p>Soldagem e recuperação de equipamentos, tubulações e estruturas, em aço carbono, inox e ferro fundido.</p></div></article>
+    <article class="card"><img src="assets/obra-rr.webp" alt="Tubulações industriais soldadas"><div class="pad"><h3>Tubulação</h3><p>Pré-fabricação, montagem e soldagem de tubulações industriais, incluindo tubulação de caldeira.</p></div></article>
+    <article class="card"><img src="assets/obra-tecsis.webp" alt="Galpão industrial com estrutura metálica e ponte rolante"><div class="pad"><h3>Estrutura metálica</h3><p>Galpões metálicos, mezaninos, divisão de galpão com painéis estruturados e estruturas sob medida.</p></div></article>
+    <article class="card"><img src="assets/solda.webp" alt="Equipe trabalhando em plataforma industrial"><div class="pad"><h3>Montagem e manutenção</h3><p>Manutenção industrial em caldeiraria, tubulação, mecânica e pintura — e desmontagem de equipamentos e galpões.</p></div></article>
+    <article class="card"><img src="assets/obra-ventura.webp" alt="Inspeção e soldagem em tubulação industrial"><div class="pad"><h3>Inspeção</h3><p>Inspeção em geral de equipamentos e tubulações, inclusive em ambiente offshore.</p></div></article>
+    <article class="card"><img src="assets/obra-brf.webp" alt="Condensadores industriais em recuperação"><div class="pad"><h3>Usinagem e instrumentação</h3><p>Frentes de usinagem e instrumentação para completar o escopo da parada ou da obra.</p></div></article>
+    <article class="card"><img src="assets/obra-brf-estrutura.webp" alt="Estrutura metálica e escada industrial"><div class="pad"><h3>Elétrica e civil</h3><p>Elétrica e civil integradas ao serviço industrial, sem você precisar contratar três empresas.</p></div></article>
+  </div>
+</div></section>
+
+<section class="obras" id="obras"><div class="wrap reveal">
+  <h2>Obras <em>realizadas</em></h2>
+  <p class="sub">Trabalhos registrados no portfólio da MB Multiprocesso, com contratante, local e serviço.</p>
+  <div class="grid">
+    <article class="obra"><img src="assets/obra-dipawa.webp" alt="Tanques industriais"><div class="pad"><h3>Dipawa Nordeste</h3><p class="local">Simões Filho/BA · via RR Inspeções</p><p>Fabricação, montagem, inspeção e pintura de tanques.</p></div></article>
+    <article class="obra"><img src="assets/obra-brf.webp" alt="Condensadores industriais"><div class="pad"><h3>Grupo B.R.F.</h3><p class="local">Simões Filho/BA</p><p>Recuperação de condensadores, fabricação e montagem de estruturas metálicas.</p></div></article>
+    <article class="obra"><img src="assets/obra-tecsis.webp" alt="Galpão com estrutura metálica"><div class="pad"><h3>Tecsis</h3><p class="local">Camaçari/BA</p><p>Fabricação e montagem de estruturas metálicas e divisão de galpão com painéis estruturados.</p></div></article>
+    <article class="obra"><img src="assets/obra-fortlev.webp" alt="Recuperação de equipamento industrial"><div class="pad"><h3>Fortlev</h3><p class="local">Camaçari/BA · via Mercosul M.B</p><p>Recuperação do braço manipulador rotoline.</p></div></article>
+    <article class="obra"><img src="assets/obra-rr.webp" alt="Tubulação de caldeira"><div class="pad"><h3>RR Inspeções</h3><p class="local">Camaçari/BA</p><p>Soldagem de tubulação de caldeira.</p></div></article>
+    <article class="obra"><img src="assets/obra-ventura.webp" alt="Soldagem e inspeção offshore"><div class="pad"><h3>Ventura / IMS</h3><p class="local">Base Naval de Aratu · via RPB Inspeções</p><p>Soldagem e inspeção na Plataforma Louisiana (offshore).</p></div></article>
+  </div>
+  <p class="nota">Nota interna da demonstração: nomes e fotos de clientes conforme o portfólio — uso público sujeito à autorização de cada empresa.</p>
+</div></section>
+
+<section><div class="wrap prova reveal">
+  <img src="assets/galpao-paineis.webp" alt="Interior de galpão industrial com painéis e plataforma elevatória">
+  <div>
+    <h2>Segurança, prazo e <em>respeito</em></h2>
+    <p>O objetivo declarado da MB é atender com eficiência, executar os serviços dentro dos padrões e normas de segurança do trabalho, cumprir os prazos estabelecidos e respeitar o meio ambiente e as pessoas.</p>
+    <ul class="lista">
+      <li>Especializada em plantas químicas, petroquímicas e alimentícias</li>
+      <li>Sediada em Salvador/BA</li>
+      <li>Pré-fabricação + montagem + manutenção no mesmo fornecedor</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="area" id="area"><div class="wrap reveal">
+  <h2>Área <em style="color:var(--amarelo)">atendida</em></h2>
+  <p class="sub">Atuação comprovada no portfólio na região metropolitana de Salvador e no Polo Industrial.</p>
+  <div class="cidades"><span>Salvador/BA</span><span>Camaçari · Polo Industrial</span><span>Simões Filho/BA</span><span>Base Naval de Aratu</span></div>
+</div></section>
+
+<section id="orcamento"><div class="wrap reveal">
+  <h2>Como pedir <em>orçamento</em></h2>
+  <p class="sub">Conte o serviço, a cidade e o prazo da sua planta. A MB avalia o escopo e retorna com a proposta.</p>
+  <div class="passos">
+    <div class="passo"><b>1</b><h3>Você chama</h3><p>WhatsApp oficial a confirmar nesta demonstração.</p></div>
+    <div class="passo"><b>2</b><h3>Descreve o serviço</h3><p>Empresa, tipo de serviço, cidade e prazo desejado.</p></div>
+    <div class="passo"><b>3</b><h3>Avaliação do escopo</h3><p>A equipe analisa fotos, medidas e condições da obra.</p></div>
+    <div class="passo"><b>4</b><h3>Proposta</h3><p>Você recebe o orçamento para aprovar antes de qualquer execução.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap reveal">
+  <h2>Perguntas <em>frequentes</em></h2>
+  <details><summary>Quais serviços a MB Multiprocesso realiza?</summary><p>Inspeção, solda, caldeiraria, montagem, usinagem, instrumentação, elétrica e civil, com foco em pré-fabricação e montagem de tubulação, estrutura metálica e manutenção industrial.</p></details>
+  <details><summary>Em quais cidades a MB já atuou?</summary><p>No portfólio constam obras em Salvador, Simões Filho, Camaçari (Polo Industrial) e Base Naval de Aratu.</p></details>
+  <details><summary>Vocês fazem mezanino e galpão metálico?</summary><p>Sim. O portfólio registra fabricação de mezanino em estrutura metálica, galpões metálicos e divisão de galpão com painéis estruturados.</p></details>
+  <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp oficial da empresa (número a confirmar) informando empresa, serviço, cidade e prazo. Preço e prazo são definidos após a avaliação do escopo — nenhum valor é prometido nesta página.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap reveal">
+  <h2>Sua planta precisa de caldeiraria, solda ou montagem?</h2>
+  <p class="sub" style="margin:0 auto 1.4rem">Fale com a MB Multiprocesso e peça a avaliação do seu serviço.</p>
+  <a class="cta" href="#orcamento">WhatsApp a confirmar</a>
+</div></section>
+
+<footer>
+  <p><strong>MB Multiprocesso</strong> — Montagens, Inspeções e Manutenção Industrial · Salvador/BA</p>
+  <p>Demonstração interna aguardando aprovação. Contatos, endereço e dados cadastrais serão publicados após confirmação da empresa.</p>
+</footer>
+<a class="wa" href="#orcamento" aria-label="WhatsApp a confirmar">WhatsApp a confirmar</a>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
